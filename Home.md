@@ -7,7 +7,8 @@ Check the sidebar for relevant pages.
 You can clone this repo into your `Mod Sources` folder (here is the [tml modding guide](https://github.com/tModLoader/tModLoader/wiki/Basic-tModLoader-Modding-Guide) if you haven't got that yet) and explore the possibilities.
 
 ## General Info
-Depending on what you want to do with your mod, there are a few things to concider/do
+Depending on what you want to do with your mod, there are a few things to concider/do.
+
 First: Read [this guide](https://github.com/tModLoader/tModLoader/wiki/Expert-Cross-Mod-Content) to familiarize yourself with cross mod concepts.
 
 If you want to make a hard dependency mod that won't work by itself without Clicker Class, in your `build.txt`, add
@@ -17,7 +18,7 @@ modReference = ClickerClass
 
 
 If you want to make a soft dependency mod that will work by itself, but will have additional content with Clicker Class, concider doing the following for added content (items, projectiles etc)
-* Override the Autoload hook, and return true/false depending on if `ClickerCompat.ClickerClass` is null
+* Override the `Autoload` hook, and return true/false depending on if `ClickerCompat.ClickerClass` is null
     * That will make that content not load if Clicker Class isn't loaded
     * You can still use the other calls just fine but they won't do anything (i.e. `IsClickerWeapon` will always return false since Clicker Class isn't loaded)
 * in your `build.txt`, add
