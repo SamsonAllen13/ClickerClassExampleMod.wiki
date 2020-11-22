@@ -23,6 +23,9 @@ If you want to make a soft dependency mod that will work by itself, but will hav
 ```
 loadAfter = ClickerClass
 ```
-    * That will make sure your mod loads after it, making your logic always follow after Clicker Class, preventing potential value mismatches
+That will make sure your mod loads after it, making your logic always follow after Clicker Class, preventing potential value mismatches
+
+
+***
 
 That's it, happy modding!
