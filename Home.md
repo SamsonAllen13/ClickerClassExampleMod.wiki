@@ -27,6 +27,18 @@ loadAfter = ClickerClass
 ```
 That will make sure your mod loads after it, making your logic always follow after Clicker Class, preventing potential value mismatches.
 
+## Troubleshooting
+If you come across something that doesn't work correctly:
+1. Check that you are using it the same way the examples do
+2. Make sure Clicker Class is actually enabled
+3. There are no exceptions in the logs. You find them in the logs folder. Look for `client.log`. (NOT the .zip file, the file named client or client.log)
+
+```
+Windows Logs: %UserProfile%\Documents\My Games\Terraria\ModLoader\Logs (This is typically found in C:\Documents)
+Linux Logs: ~/.local/share/Terraria/ModLoader/Logs/ or $XDG_DATA_HOME/Terraria/ModLoader/Logs/
+Mac Logs: ~/Library/Application support/Terraria/ModLoader/Logs/
+```
+
 
 ***
 
