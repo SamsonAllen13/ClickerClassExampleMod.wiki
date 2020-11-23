@@ -44,6 +44,7 @@ Linux Logs: ~/.local/share/Terraria/ModLoader/Logs/ or $XDG_DATA_HOME/Terraria/M
 Mac Logs: ~/Library/Application support/Terraria/ModLoader/Logs/
 ```
 
+4. If you still have issues, or questions, visit the [Thorium Mod discord](https://discord.com/invite/ZyYdrZg) for (where the clicker class channel is)
 
 ***
 
