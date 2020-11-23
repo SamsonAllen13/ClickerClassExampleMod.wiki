@@ -1,8 +1,8 @@
 This page walks you through the process of creating a clicker weapon.
 
-**DISCLAIMER #1: This page takes for granted that you followed the first steps to add mod compatibility to your mod, read [this](https://github.com/SamsonAllen13/ClickerClassExampleMod/wiki#first-steps).**
+**DISCLAIMER #1: This page takes for granted that you know how to mod items into the game, for the basics, read [this tml guide](https://github.com/tModLoader/tModLoader/wiki/Basic-Item).**
 
-**DISCLAIMER #2: This page takes for granted that you know how to mod items into the game, for the basics, read [this tml guide](https://github.com/tModLoader/tModLoader/wiki/Basic-Item).**
+**DISCLAIMER #2: This page takes for granted that you followed the first steps to add mod compatibility to your mod, read [this](https://github.com/SamsonAllen13/ClickerClassExampleMod/wiki#first-steps).**
 
 ### Step By Step
 #### Step 1:
