@@ -11,6 +11,8 @@ Depending on what you want to do with your mod, there are a few things to concid
 
 First: Read [this guide](https://github.com/tModLoader/tModLoader/wiki/Expert-Cross-Mod-Content) to familiarize yourself with cross mod concepts.
 
+Then copy [this file](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/master/ClickerCompat.cs) into your mods root folder (where the `build.txt` is) and read its comments. It contains everything you need to start working with Clicker Class.
+
 If you want to make a hard dependency mod that won't work by itself without Clicker Class, in your `build.txt`, add
 ```
 modReference = ClickerClass
