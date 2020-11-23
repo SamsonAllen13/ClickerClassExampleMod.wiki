@@ -7,12 +7,15 @@ Check the sidebar for relevant pages.
 You can clone this repo into your `Mod Sources` folder (here is the [tml modding guide](https://github.com/tModLoader/tModLoader/wiki/Basic-tModLoader-Modding-Guide) if you haven't got that yet) and explore the possibilities.
 
 ## General Info
+
+### First Steps
 Depending on what you want to do with your mod, there are a few things to concider/do.
 
 First: Read [this guide](https://github.com/tModLoader/tModLoader/wiki/Expert-Cross-Mod-Content) to familiarize yourself with cross mod concepts.
 
 Then copy [this file](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/master/ClickerCompat.cs) into your mods root folder (where the `build.txt` is) and read its comments. It contains everything you need to start working with Clicker Class.
 
+### The Rest Of The Owl
 If you want to make a hard dependency mod that won't work by itself without Clicker Class, in your `build.txt`, add
 ```
 modReference = ClickerClass
