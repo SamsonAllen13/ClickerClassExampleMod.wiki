@@ -1,12 +1,13 @@
-Here are all currently available and newly added calls, complete with documentation, linked to the repo (because I'm lazy).
-Technical breakdown/listing can be found on the [main mod's repo](https://github.com/SamsonAllen13/ClickerClass/blob/master/ClickerClass.cs).
+Here are all currently available and newly added calls
+
+Technical breakdown/listing can be found on the [main mod's repo](https://github.com/SamsonAllen13/ClickerClass/blob/master/ClickerModCalls.cs).
 
 Any changes to existing calls will be documented here.
 
-Initial release calls [here](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/master/ClickerCompat.cs#L54)
+Documentation and call wrappers [here](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/master/ClickerCompat.cs)
 
 ## Version 1.2.1:
-- Fixed `ClickerCompat.GetClickAmount()` and `ClickerCompat.GetClickerAmountTotal()` returning float instead of int
+- Fixed `ClickerCompat.GetClickAmount()` and `ClickerCompat.GetClickerAmountTotal()` returning float instead of int (**API Breaking**, update your mod if you were using that previously)
 
 - Added Get and Set calls for accessory effects, and Get calls for armor sets:
 
