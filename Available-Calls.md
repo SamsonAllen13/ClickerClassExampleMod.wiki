@@ -4,9 +4,10 @@ Technical breakdown/listing can be found on the [main mod's repo](https://github
 
 Any changes to existing calls will be documented here.
 
-Documentation and call wrappers [here](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/master/ClickerCompat.cs)
+Documentation and call wrappers [here](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/master/ClickerCompat.cs) (possibly indated, navigate to branches, swap to tags, and pick the latest version if you need to)
 
 ## Version 1.2.1:
+[Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.2.1/ClickerCompat.cs)
 - Fixed `ClickerCompat.GetClickAmount()` and `ClickerCompat.GetClickerAmountTotal()` returning float instead of int (**API Breaking**, update your mod if you were using that previously)
 
 - Added Get and Set calls for accessory effects, and Get calls for armor sets:
@@ -19,7 +20,7 @@ Documentation and call wrappers [here](https://github.com/SamsonAllen13/ClickerC
 
 
 ## Version 1.2:
-Initial release calls
+[Initial release calls](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.2/ClickerCompat.cs)
 
 ## Versions before 1.2:
 No calls 
