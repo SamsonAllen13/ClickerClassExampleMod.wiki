@@ -50,7 +50,7 @@ To add an effect to a clicker, like in **Step 4** you write `ClickerCompat.AddEf
 You can also make use of the fact that these effects can simply be toggled just like other things on a player (aswell as checking if they are enabled). Use `ClickerCompat.EnableClickEffect(player, "ModName:InternalName")` and `ClickerCompat.HasClickEffect(player, "ModName:InternalName")`. See [ExampleClickerAccessory](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/master/Items/Accessories/ExampleClickerAccessory.cs) for basic usage.
 
 #### Adding custom Click Effects
-You can add your own effects to the game simply by calling `ClickerCompat.RegisterClickEffect` in a suitable hook (most often SetStaticDefaults). For example:
+You can add your own effects to the game simply by calling `ClickerCompat.RegisterClickEffect` in a suitable hook (most often `SetStaticDefaults`). For example:
 ```cs
 //using Microsoft.Xna.Framework;
 //using Terraria;
@@ -65,6 +65,6 @@ string uniqueName = ClickerCompat.RegisterClickEffect(mod, "ExampleEffect", "Min
 });
 ```
 
-This registers the effect so you can use it anywhere you want. It is recommended to assign uniqueName (which will have the "ModName:InternalName" format) somewhere so you can reference it easier without manually having to write the string each time.
+This registers the effect so you can use it anywhere you want. It is recommended to assign `uniqueName` (which will have the "ModName:InternalName" format) somewhere so you can reference it easier without manually having to write the string each time (this is important to do if the `uniqueName` representation changes in a future update!).
 
 ***
