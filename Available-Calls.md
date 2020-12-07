@@ -24,7 +24,7 @@ Documentation and call wrappers [here](https://github.com/SamsonAllen13/ClickerC
      * Added `GetPlayerStat`->`clickerPerSecond`
 
 Updated ClickerClassExampleMod:
-* Added an advanced clicker weapon, adding a custom effect which uses a custom clicker projectile
+* Added an advanced clicker weapon, with a custom outline, adding a custom effect which uses a custom clicker projectile
     * Revisit the weapon clicker guide on the wiki for updated instructions
 
 
