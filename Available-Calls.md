@@ -6,6 +6,28 @@ Any changes to existing calls will be documented here.
 
 Documentation and call wrappers [here](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/master/ClickerCompat.cs) (possibly indated, navigate to branches, swap to tags, and pick the latest version if you need to)
 
+## Version 1.2.2:
+[Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.2.2/ClickerCompat.cs):
+* Fixes
+    * Fixed `GetPlayerStat->clickAmountTotal` call not working at all, now also requires an effect name as a parameter
+
+* Removals/Changes
+     * *Reminder that all of these are still backwards compatible, you don't HAVE to update your mod immediately*
+     * `SetAmount` is deleted
+     * `SetEffect` is obsolete
+     * `GetAccessory/SetAccessory`->`ChocolateChip/StickyKeychain` is obsolete
+
+* Additions/Changes
+     * Added `borderTexture` parameter for `RegisterClickerWeapon`
+     * Added `GetPathToBorderTexture`
+     * Added `RegisterClickEffect`, `IsClickEffect`, `AddEffect`, `GetAllEffectNames`, `GetClickEffectAsDict`, `EnableClickEffect` and `HasClickEffect`
+     * Added `GetPlayerStat`->`clickerPerSecond`
+
+Updated ClickerClassExampleMod:
+* Added an advanced clicker weapon, adding a custom effect which uses a custom clicker projectile
+    * Revisit the weapon clicker guide on the wiki for updated instructions
+
+
 ## Version 1.2.1:
 [Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.2.1/ClickerCompat.cs)
 - Fixed `ClickerCompat.GetClickAmount()` and `ClickerCompat.GetClickerAmountTotal()` returning float instead of int (**API Breaking**, update your mod if you were using that previously)
