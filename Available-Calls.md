@@ -6,6 +6,16 @@ Any changes to existing calls will be documented here.
 
 Documentation and call wrappers [here](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/master/ClickerCompat.cs) (possibly indated, navigate to branches, swap to tags, and pick the latest version if you need to)
 
+## Version 1.2.4:
+[Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.2.4/ClickerCompat.cs):
+* Fixes
+    * Fixed several SetPlayerStat stat limits: `clickerCrit`, `clickerDamage`, `clickerBonus`, `clickerBonusPercent` and `clickerRadius`
+
+* Additions/Changes
+    * `RegisterClickEffect` accepts null for display name and description, useful if you wish to also use .lang for your mod
+    * `GetClickEffectAsDict` changed `"InternalName"` representation, added `"Mod"` and `"UniqueName"` keys
+
+
 ## Version 1.2.2:
 [Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.2.2/ClickerCompat.cs):
 * Fixes
