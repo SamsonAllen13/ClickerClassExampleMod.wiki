@@ -6,6 +6,15 @@ Any changes to existing calls will be documented here.
 
 Documentation and call wrappers [here](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/master/ClickerCompat.cs) (possibly indated, navigate to branches, swap to tags, and pick the latest version if you need to)
 
+## Version 1.2.6:
+[Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.2.6/ClickerCompat.cs):
+* Fixes
+    * Fixed some outdated calls not being handled properly
+
+* Additions/Changes
+    * `GetAccessory/SetAccessory` now accepts "GoldenTicket" and "PortableParticleAccelerator"
+    * Added `SetDisplayMoneyGenerated`
+
 ## Version 1.2.4:
 [Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.2.4/ClickerCompat.cs):
 * Fixes
