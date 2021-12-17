@@ -4,7 +4,7 @@ Technical breakdown/listing can be found on the [main mod's repo](https://github
 
 Any changes to existing calls will be documented here.
 
-Documentation and call wrappers [here](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/master/ClickerCompat.cs) (possibly indated, navigate to branches, swap to tags, and pick the latest version if you need to)
+Documentation and call wrappers [here](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/master/ClickerCompat.cs) (possibly indated (or outdated if `1.4`), navigate to branches, swap to tags, and pick the latest version if you need to)
 
 ## Version 1.3:
 [Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.3/ClickerCompat.cs):
