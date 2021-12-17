@@ -1,6 +1,6 @@
 Here are all currently available and newly added calls
 
-Technical breakdown/listing can be found on the [main mod's repo](https://github.com/SamsonAllen13/ClickerClass/blob/master/ClickerModCalls.cs).
+Technical breakdown/listing can be found on the [main mod's repo](https://github.com/SamsonAllen13/ClickerClass/blob/master/ClickerModCalls.cs). Change to the `1.4` branch if needed.
 
 Any changes to existing calls will be documented here.
 
