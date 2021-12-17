@@ -6,6 +6,31 @@ Any changes to existing calls will be documented here.
 
 Documentation and call wrappers [here](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/master/ClickerCompat.cs) (possibly indated, navigate to branches, swap to tags, and pick the latest version if you need to)
 
+## Version 1.3:
+[Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.3/ClickerCompat.cs):
+
+* 1.4 Update!
+    * Now works with the associated tml release for Terraria 1.4 content.
+    * Obsolete/Outdated calls from 1.3 are no longer supported in 1.4.
+
+* ClickerCompat changes
+    * No more manually calling `Load` and `Unload`
+
+* Additions/Changes
+    * Added more options for accessory/armor set calls to mirror new content
+    * Added `GetAccessoryItem/SetAccessoryItem` for accessories that cause projectile spawning (for proper tracking of `IProjectileSource`)
+    * Added `SetClickerProjectileDefaults`, `IsClickerWeaponProj`, and `RegisterClickerWeaponProjectile`
+    * `Color` value of the `GetClickEffectAsDict` return is now `Func<Color>`
+    * `Action` value of the `GetClickEffectAsDict` return now has `ProjectileSource_Item_WithAmmo` as it's second parameter
+    * `RegisterClickEffect` now has a `Func<Color>` overload
+    * `Action` parameter of `RegisterClickEffect` now has `ProjectileSource_Item_WithAmmo` as it's second parameter
+    * `GetAccessory/SetAccessory` changes:
+        * `EnchantedLED2`now available
+        * `Cookie` now changed to `CookieVisual` and `CookieVisual2` for one of the two possible visuals for cookies. Use in conjunction with `GetAccessoryItem/SetAccessoryItem`+ `Cookie`
+
+Updated ClickerClassExampleMod:
+* Please revisit the examples again to see how the new calls are used and which new calls are now mandatory.
+
 ## Version 1.2.6:
 [Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.2.6/ClickerCompat.cs):
 * Fixes
