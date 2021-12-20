@@ -1,4 +1,4 @@
-Here are all currently available and newly added calls
+Here are all currently available and newly added calls.
 
 Technical breakdown/listing can be found on the [main mod's repo](https://github.com/SamsonAllen13/ClickerClass/blob/master/ClickerModCalls.cs). Change to the `1.4` branch if needed.
 
@@ -7,11 +7,11 @@ Any changes to existing calls will be documented here.
 Documentation and call wrappers [here](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/master/ClickerCompat.cs) (possibly indated (or outdated if `1.4`), navigate to branches, swap to tags, and pick the latest version if you need to)
 
 ## Version 1.3:
-[Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.3/ClickerCompat.cs):
+[Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.3/ClickerCompat.cs)
 
 * 1.4 Update!
-    * Now works with the associated tml release for Terraria 1.4 content.
-    * Obsolete/Outdated calls from 1.3 are no longer supported in 1.4.
+    * Now works with the associated tml release for Terraria 1.4 content
+    * Obsolete/Outdated calls from 1.3 are no longer supported in 1.4
 
 * ClickerCompat changes
     * No more manually calling `Load` and `Unload`
@@ -29,10 +29,10 @@ Documentation and call wrappers [here](https://github.com/SamsonAllen13/ClickerC
         * `Cookie` now changed to `CookieVisual` and `CookieVisual2` for one of the two possible visuals for cookies. Use in conjunction with `GetAccessoryItem/SetAccessoryItem`+ `Cookie`
 
 Updated ClickerClassExampleMod:
-* Please revisit the examples again to see how the new calls are used and which new calls are now mandatory.
+* Please revisit the examples again to see how the new calls are used and which new calls are now mandatory
 
 ## Version 1.2.6:
-[Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.2.6/ClickerCompat.cs):
+[Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.2.6/ClickerCompat.cs)
 * Fixes
     * Fixed some outdated calls not being handled properly
 
@@ -41,7 +41,7 @@ Updated ClickerClassExampleMod:
     * Added `SetDisplayMoneyGenerated`
 
 ## Version 1.2.4:
-[Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.2.4/ClickerCompat.cs):
+[Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.2.4/ClickerCompat.cs)
 * Fixes
     * Fixed several SetPlayerStat stat limits: `clickerCrit`, `clickerDamage`, `clickerBonus`, `clickerBonusPercent` and `clickerRadius`
 
@@ -51,7 +51,7 @@ Updated ClickerClassExampleMod:
 
 
 ## Version 1.2.2:
-[Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.2.2/ClickerCompat.cs):
+[Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.2.2/ClickerCompat.cs)
 * Fixes
     * Fixed `GetPlayerStat->clickAmountTotal` call not working at all, now also requires an effect name as a parameter
 
