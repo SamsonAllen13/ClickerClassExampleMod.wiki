@@ -6,6 +6,8 @@ Check the sidebar for relevant pages.
 
 You can clone this repo into your `Mod Sources` folder (here is the [tml modding guide](https://github.com/tModLoader/tModLoader/wiki/Basic-tModLoader-Modding-Guide) if you haven't got that yet) and explore the possibilities.
 
+If you mod on 1.4, checkout/switch to the `1.4` branch.
+
 ## General Info
 
 ### First Steps
