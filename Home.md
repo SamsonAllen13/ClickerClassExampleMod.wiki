@@ -15,12 +15,11 @@ First: Read [this guide](https://github.com/tModLoader/tModLoader/wiki/Expert-Cr
 
 Then copy [this file](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/master/ClickerCompat.cs) into your mods root folder (where the `build.txt` is) and read its comments. It contains everything you need to start working with Clicker Class.
 
-### The Rest Of The Owl
+### The Rest
 If you want to make a hard dependency mod that won't work by itself without Clicker Class, in your `build.txt`, add
 ```
 modReference = ClickerClass
 ```
-
 
 If you want to make a soft dependency mod that will work by itself, but will have additional content with Clicker Class, concider doing the following for added content (items, projectiles etc)
 * Override the `Autoload` hook, and return true/false depending on if `ClickerCompat.ClickerClass` is null
@@ -38,13 +37,23 @@ If you come across something that doesn't work correctly:
 2. Make sure Clicker Class is actually enabled
 3. There are no exceptions in the logs. You find them in the logs folder. Look for `client.log`. (NOT the .zip file, the file named client or client.log)
 
+**[1.3]** 
 ```
 Windows Logs: %UserProfile%\Documents\My Games\Terraria\ModLoader\Logs (This is typically found in C:\Documents)
 Linux Logs: ~/.local/share/Terraria/ModLoader/Logs/ or $XDG_DATA_HOME/Terraria/ModLoader/Logs/
 Mac Logs: ~/Library/Application support/Terraria/ModLoader/Logs/
 ```
 
-4. If you still have issues, or questions, visit the [Thorium Mod discord](https://discord.com/invite/ZyYdrZg) for (where the clicker class channel is)
+**[1.4]**
+```
+For startup issues - Install Directory/tModLoader-Logs/Launch.log
+For client issues - Install Directory/tModLoader-Logs/client.log
+For server issues - Install Directory/tModLoader-Logs/server.log
+```
+
+_(To get to your install directory on Steam - right click tModLoader in the library, then hover over Manage and click on Browse local files.)_
+
+4. If you still have issues, or questions, visit the [Thorium Mod discord](https://discord.com/invite/ZyYdrZg) (for where the clicker class channel is)
 
 ***
 
