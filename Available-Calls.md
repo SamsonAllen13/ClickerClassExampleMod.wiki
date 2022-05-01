@@ -1,10 +1,19 @@
 Here are all currently available and newly added calls.
 
-Technical breakdown/listing can be found on the [main mod's repo](https://github.com/SamsonAllen13/ClickerClass/blob/master/ClickerModCalls.cs). Change to the `1.4` branch if needed.
+Technical breakdown/listing can be found on the [main mod's repo](https://github.com/SamsonAllen13/ClickerClass/blob/master/ClickerModCalls.cs). Change to the `1.3` branch if needed.
 
 Any changes to existing calls will be documented here.
 
-Documentation and call wrappers [here](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/master/ClickerCompat.cs) (possibly indated (or outdated if `1.4`), navigate to branches, swap to tags, and pick the latest version if you need to)
+Documentation and call wrappers [here](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/master/ClickerCompat.cs) (possibly indated if on `1.3` tml, navigate to branches, swap to tags, and pick the latest version if you need to)
+
+## Version 1.3.2
+[Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.3.2/ClickerCompat.cs)
+
+* IMPORTANT
+    * Make sure to use the `position` for ClickEffects instead of `Main.MouseWorld` for compatibility with new accessories.
+
+* Additions/Changes
+    * Added more options for accessory/armor set calls to mirror new content
 
 ## Version 1.3:
 [Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.3/ClickerCompat.cs)
