@@ -28,7 +28,7 @@ Override `SetDefaults` in it and use the `SetClickerWeaponDefaults` method:
 public override void SetDefaults()
 {
 	//This call is mandatory as it sets common stats like useStyle which is shared between all clickers
-	ClickerCompat.SetClickerWeaponDefaults(item);
+	ClickerCompat.SetClickerWeaponDefaults(Item);
 
 	//Other item stats assigned here
 }
@@ -37,7 +37,7 @@ What this does is make the weapon actually behave like all other clicker weapons
 
 #### Step 4:
 To make the clicker weapon unique, you can modify certain stats in `SetDefaults` aswell, a full list can be found in the `ClickerCompat` class in the `Item Calls` region.
-Example: `ClickerCompat.SetRadius(item, 0.3f);` will give the clicker a default radius of 30 pixels (in addition to the default 100 pixel radius the player has)
+Example: `ClickerCompat.SetRadius(Item, 0.3f);` will give the clicker a default radius of 30 pixels (in addition to the default 100 pixel radius the player has)
 
 ***
 
@@ -45,7 +45,7 @@ Example: `ClickerCompat.SetRadius(item, 0.3f);` will give the clicker a default 
 Almost every clicker in Clicker Class has a special effect that occurs after a certain amount of clicks. You can add these to any clicker weapon (even more than one), and also enable them through accessories etc.
 
 #### Using a Click Effect
-To add an effect to a clicker, like in **Step 4** you write `ClickerCompat.AddEffect(item, "ModName:InternalName");`, where `"ModName:InternalName"` can be any effect from any mod that adds effects. Clicker Class provides multiple effects found [here (Registered Effects)](https://github.com/SamsonAllen13/ClickerClass/blob/master/ClickEffect.cs), accessed via the ClickerClass mod prefix, and their name as the suffix, like this: `"ClickerClass:Embrittle"`.
+To add an effect to a clicker, like in **Step 4** you write `ClickerCompat.AddEffect(Item, "ModName:InternalName");`, where `"ModName:InternalName"` can be any effect from any mod that adds effects. Clicker Class provides multiple effects found [here (Registered Effects)](https://github.com/SamsonAllen13/ClickerClass/blob/master/ClickEffect.cs), accessed via the ClickerClass mod prefix, and their name as the suffix, like this: `"ClickerClass:Embrittle"`.
 
 You can also make use of the fact that these effects can simply be toggled just like other things on a player (aswell as checking if they are enabled). Use `ClickerCompat.EnableClickEffect(player, "ModName:InternalName")` and `ClickerCompat.HasClickEffect(player, "ModName:InternalName")`. See [ExampleClickerAccessory](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/master/Items/Accessories/ExampleClickerAccessory.cs) for basic usage.
 
@@ -55,12 +55,12 @@ You can add your own effects to the game simply by calling `ClickerCompat.Regist
 //using Microsoft.Xna.Framework;
 //using Terraria;
 
-string uniqueName = ClickerCompat.RegisterClickEffect(mod, "ExampleEffect", "Mini Clickers", "Creates 5 Mini Clickers around the cursor for 20% damage", 6, Color.Red, delegate (Player player, Vector2 position, int type, int damage, float knockBack)
+string uniqueName = ClickerCompat.RegisterClickEffect(Mod, "ExampleEffect", "Mini Clickers", "Creates 5 Mini Clickers around the cursor for 20% damage", 6, Color.Red, delegate (Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, int type, int damage, float knockBack)
 {
 	Main.PlaySound(SoundID.Chat, (int)position.X, (int)position.Y, -1);
 	for (int i = 0; i < 5; i++)
 	{
-		Projectile.NewProjectile(Main.MouseWorld + 20 * Vector2.UnitX.RotatedByRandom(MathHelper.TwoPi), Vector2.Zero, ModContent.ProjectileType<MiniClicker>(), (int)(damage * 0.2f), 0f, Main.myPlayer);
+		Projectile.NewProjectile(source, position + 20 * Vector2.UnitX.RotatedByRandom(MathHelper.TwoPi), Vector2.Zero, ModContent.ProjectileType<MiniClicker>(), (int)(damage * 0.2f), 0f, Main.myPlayer);
 	}
 });
 ```
