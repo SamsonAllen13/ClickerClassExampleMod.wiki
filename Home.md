@@ -24,7 +24,7 @@ modReference = ClickerClass
 ```
 
 If you want to make a soft dependency mod that will work by itself, but will have additional content with Clicker Class, concider doing the following for added content (items, projectiles etc)
-* Override the `Autoload` hook, and return true/false depending on if `ClickerCompat.ClickerClass` is null
+* Override the `IsLoadingEnabled` hook, and return true/false depending on if `ClickerCompat.ClickerClass` is null
     * That will make that content not load if Clicker Class isn't loaded
     * You can still use the other calls just fine but they won't do anything (i.e. `IsClickerWeapon` will always return false since Clicker Class isn't loaded)
 * in your `build.txt`, add
