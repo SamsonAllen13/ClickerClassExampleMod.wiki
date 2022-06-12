@@ -6,6 +6,12 @@ Any changes to existing calls will be documented here.
 
 Documentation and call wrappers [here](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/master/ClickerCompat.cs) (possibly indated if on `1.3` tml, navigate to branches, swap to tags, and pick the latest version if you need to)
 
+## Version 1.3.2.4:
+[Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.3.2.4/ClickerCompat.cs)
+
+* Fixes
+    * Fixed ClickerCompat.GetClickerPerSecond, now returns float
+
 ## Version 1.3.2:
 [Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.3.2/ClickerCompat.cs)
 
