@@ -6,6 +6,19 @@ Any changes to existing calls will be documented here.
 
 Documentation and call wrappers [here](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/master/ClickerCompat.cs) (possibly indated if on `1.3` tml, navigate to branches, swap to tags, and pick the latest version if you need to)
 
+## Version 1.3.2.6:
+[Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.3.2.6/ClickerCompat.cs)
+
+* Clicker Class Changes
+    * Auto-reuse was reworked - clickers will never auto-reuse unless you use the new API calls. Revisit them if your mod added auto-reuse to clickers.
+
+* Additions/Changes
+    * Added `SetAccessoryType`, allowing accessories to control if they belong to an archetype so that they won't be able to be equipped alongside eachother
+    * Added `SetAutoReuseEffect`, allowing clickers to get auto-reused with customized speed, optional hotkey and click effect proc disabling.
+    * `SetAccessory/GetAccessory`: Removed "HandCream" and "IcePack" as options
+        * Has **not** been made backwards compatible, due to internal changes in Clicker Class, aswell as encouraging use of the new API
+        * Fetching the status of enabled auto reuse effects is not possible. Let us know if you have a valid use case for it if you need it back
+
 ## Version 1.3.2.4:
 [Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.3.2.4/ClickerCompat.cs)
 
