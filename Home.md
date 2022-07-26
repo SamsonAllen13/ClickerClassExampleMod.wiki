@@ -29,7 +29,7 @@ If you want to make a soft dependency mod that will work by itself, but will hav
     * You can still use the other calls just fine but they won't do anything (i.e. `IsClickerWeapon` will always return false since Clicker Class isn't loaded)
 * in your `build.txt`, add
 ```
-loadAfter = ClickerClass
+sortAfter = ClickerClass
 ```
 That will make sure your mod loads after it, making your logic always follow after Clicker Class, preventing potential value mismatches.
 
