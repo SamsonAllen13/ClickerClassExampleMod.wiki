@@ -1,4 +1,6 @@
-Welcome to the ClickerClassExampleMod wiki!
+<div align="center"><img src="https://i.imgur.com/aHbY6uI.png"></div>
+
+Welcome to the **ClickerClassExampleMod wiki**!
 
 This is the Example Mod for the [Clicker Class](https://github.com/SamsonAllen13/ClickerClass) mod. It serves as an up-to-date hub for cross mod interaction with Clicker Class.
 
