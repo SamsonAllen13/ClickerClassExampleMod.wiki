@@ -1,11 +1,16 @@
 This page walks you through the process of creating a clicker weapon.
 
-**DISCLAIMER #1: This page takes for granted that you know how to mod items into the game, for the basics, read [this tml guide](https://github.com/tModLoader/tModLoader/wiki/Basic-Item).**
+> **DISCLAIMER**<br/>
+> This page assumes you know how to mod items into Terraria. For the basics, please read [this tModLoader guide](https://github.com/tModLoader/tModLoader/wiki/Basic-Item).
 
-**DISCLAIMER #2: This page takes for granted that you followed the first steps to add mod compatibility to your mod, read [this](https://github.com/SamsonAllen13/ClickerClassExampleMod/wiki#first-steps).**
+> **DISCLAIMER**<br/>
+> This page assumes you've already followed the first steps to add Clicker Class compatibility to your own mod. If not, please read [this guide](Home#First-Steps).
 
-### Step By Step
-(You can find full code of a basic clicker [here](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/master/Items/Weapons/Clickers/ExampleClicker.cs))
+# Step-By-Step
+
+> **NOTE**<br/>
+> You can find the full code for a basic clicker weapon [here](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/master/Items/Weapons/Clickers/ExampleClicker.cs).
+
 #### Step 1:
 Create a file and a `ModItem` class in it.
 
@@ -20,7 +25,7 @@ public override void SetStaticDefaults()
 	DisplayName.SetDefault("Example Clicker");
 }
 ```
-What this does is make the game know it belongs to the clicker class archetype, and is also a clicker weapon. Without it, it won't behave like a clicker weapon (impacts too many things to list).
+What this does is make the game know it belongs to the Clicker Class archetype, and is also a clicker weapon. Without it, the item will not behave like a clicker weapon (impacts too many things to list).
 
 #### Step 3:
 Override `SetDefaults` in it and use the `SetClickerWeaponDefaults` method:
@@ -36,12 +41,12 @@ public override void SetDefaults()
 What this does is make the weapon actually behave like all other clicker weapons (same use style, same animation time etc.), and most importantly, makes it spawn the regular "damaging" clicker projectile responsible for damage. You should usually follow this up with assigning width, height, damage, knockback etc. yourself.
 
 #### Step 4:
-To make the clicker weapon unique, you can modify certain stats in `SetDefaults` aswell, a full list can be found in the `ClickerCompat` class in the `Item Calls` region.
+To make the clicker weapon unique, you can modify certain stats in `SetDefaults` as well; a full list can be found in the `ClickerCompat` class in the `Item Calls` region.
 Example: `ClickerCompat.SetRadius(Item, 0.3f);` will give the clicker a default radius of 30 pixels (in addition to the default 100 pixel radius the player has)
 
 ***
 
-### Advanced: Click Effects
+# Advanced: Click Effects
 Almost every clicker in Clicker Class has a special effect that occurs after a certain amount of clicks. You can add these to any clicker weapon (even more than one), and also enable them through accessories etc.
 
 #### Using a Click Effect
@@ -62,7 +67,8 @@ string uniqueName = ClickerCompat.RegisterClickEffect(Mod, "ExampleEffect", "Min
 	{
 		Projectile.NewProjectile(source, position + 20 * Vector2.UnitX.RotatedByRandom(MathHelper.TwoPi), Vector2.Zero, ModContent.ProjectileType<MiniClicker>(), (int)(damage * 0.2f), 0f, Main.myPlayer);
 	}
-});
+},
+preHardmode: true);
 ```
 
 This registers the effect so you can use it anywhere you want. It is recommended to assign `uniqueName` (which will have the "ModName:InternalName" format) somewhere so you can reference it easier without manually having to write the string each time (this is important to do if the `uniqueName` representation changes in a future update!).
