@@ -12,6 +12,7 @@ If you mod on 1.3, checkout/switch to the `1.3` branch.
 
 ### Clicker Class Compatibility
 
+> **NOTE**<br/>
 > Not familiar with cross-mod concepts in tModLoader? Please read [this guide](https://github.com/tModLoader/tModLoader/wiki/Expert-Cross-Mod-Content)!
 
 To start working with Clicker Class, please download [`ClickerCompat.cs`](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/master/ClickerCompat.cs), place the file into your mod's root folder (where the `build.txt` is), and change the namespace from `ClickerClassExampleMod` to your mod's internal name. This file contains everything you need to start working with Clicker Class, so be sure to read all the comments!
@@ -57,6 +58,7 @@ For client issues: Install Directory/tModLoader-Logs/client.log
 For server issues: Install Directory/tModLoader-Logs/server.log
 ```
 
+> **NOTE**<br/>
 > To get to your install directory on Steam - right click tModLoader in the library, then hover over Manage and click on Browse local files!
 
 4. If you still have issues, or questions, visit our [Discord server](https://discord.com/invite/ZyYdrZg) (Clicker Class channels are part of the Thorium Mod server)!
