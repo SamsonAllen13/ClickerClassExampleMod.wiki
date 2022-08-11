@@ -7,7 +7,7 @@ Any changes to existing calls will be documented here.
 Documentation and call wrappers [here](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/master/ClickerCompat.cs) (possibly indated if on `1.3` tml, navigate to branches, swap to tags, and pick the latest version if you need to)
 
 ## Version 1.3.3:
-[Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/master/ClickerCompat.cs)
+[Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.3.3/ClickerCompat.cs)
 
 * Additions/Changes
     * Added optional parameter `preHardMode` to `RegisterClickEffect`, indicating if the registered clicker effect is obtainable in Pre-Hardmode. Used in Clicker Class for the Burning Super Death Clicker.
