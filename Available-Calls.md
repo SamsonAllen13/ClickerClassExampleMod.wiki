@@ -6,6 +6,24 @@ Any changes to existing calls will be documented here.
 
 Documentation and call wrappers [here](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/master/ClickerCompat.cs) (possibly indated if on `1.3` tml, navigate to branches, swap to tags, and pick the latest version if you need to)
 
+## Version 1.4.0:
+[Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.4.0/ClickerCompat.cs)
+
+* Additions/Changes
+    * **Changes are breaking due to tml 1.4.4 being a breaking update aswell**
+    * Added `SetSFXButtonDefaults`, used for setting the properties of an SFX Button in SetDefaults
+    * Added `RegisterSFXButton`, used for registering an SFX Button with a PlaySound callback
+    * Added `IsSFXButton`, used for checking if an item is an SFX Button
+    * Added `GetSFXButton`, used for retrieving the PlaySound callback of an SFX Button
+    * Added `GetAllSFXButtonStacks`, used for retrieving all currently active "SFX Button stacks
+    * Added `AddSFXButtonStack`, used for manually adding to the given SFX Button's stack
+    * `SetAccessory/GetAccessory`: Moved `GoldenTicket` to `SetAccessoryItem/GetAccessoryItem`
+    * `RegisterClickEffect`: Changed parameters - `string displayName, string description` gone, replaced with `object[] nameArgs = null, object[] descriptionArgs = null` which are bound on load. Text is autoloaded like before (you will see them appear in the localization file now), new args allow for formatting
+    * `GetClickEffectAsDict`: Changed types of the `object` values: `DisplayName` and `Description` are changed from `string` to `LocalizedText`
+    * Localization:
+        * Your clicker tooltips should look like this: `Tooltip: "{$Mods.ClickerClass.Common.Tooltips.Clicker}"`
+        * ClickEffect text is now automatically populated
+
 ## Version 1.3.3:
 [Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.3.3/ClickerCompat.cs)
 
