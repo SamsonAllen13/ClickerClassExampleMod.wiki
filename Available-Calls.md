@@ -6,6 +6,13 @@ Any changes to existing calls will be documented here.
 
 Documentation and call wrappers [here](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/master/ClickerCompat.cs) (possibly indated if on `1.3` tml, navigate to branches, swap to tags, and pick the latest version if you need to)
 
+## Version 1.4.2:
+[Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.4.2/ClickerCompat.cs)
+
+* Additions/Changes
+    * Obsoleted `GetClickerRadius`, use `GetClickerRadiusNew`, which returns a `StatModifier` instead
+    * Added `SetClickerRadiusMult` to apply multiplicative changes to the clicker radius stat
+
 ## Version 1.4.0:
 [Updated ClickerCompat](https://github.com/SamsonAllen13/ClickerClassExampleMod/blob/v1.4.0/ClickerCompat.cs)
 
